@@ -1,0 +1,489 @@
+/*
+--Responsive Breakpoints
+sm: 640px - mobile phone size
+md: 768px - Tablet size
+lg: 1024px - Laptop standard size
+xl: 1280px -- larger wide desktop size
+*/
+
+/* Section CSS */
+@import "about.css";
+@import "contact.css";
+@import "product.css";
+
+
+/* Custom Styles */
+
+.navbar-custom {
+    background-color: #0a7bce;
+    font-weight: 700;
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+    color: white;
+}
+
+.navbar-custom .nav-link:hover {
+    color: #ffcc00;
+}
+
+.hero-section {
+  position: relative;
+  height: 450px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding-left: 60px;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.hero-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  z-index: 1;
+  user-select: none;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(10, 30, 70, 0.55); /* dark translucent blue overlay */
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 600px;
+}
+
+.hero-content h1 {
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 0.7rem;
+}
+
+.hero-content p {
+  font-size: 1.05rem;
+  margin-bottom: 2rem;
+  font-weight: 400;
+}
+
+/* Buttons container */
+.btn-group {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Buttons styling */
+.btn-custom {
+  background-color: rgba(220, 220, 220, 0.85);
+  border: none;
+  border-radius: 20px;
+  padding: 0.5rem 1.75rem;
+  color: black;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-custom:hover {
+  background-color: rgba(200, 200, 200, 1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero-section {
+    height: 320px;
+    padding-left: 30px;
+  }
+
+  .hero-img {
+    height: 320px;
+  }
+
+  .hero-content h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero-content p {
+    font-size: 0.95rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .btn-group {
+    gap: 0.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section {
+    height: 260px;
+    padding-left: 20px;
+  }
+
+  .hero-img {
+    height: 260px;
+  }
+
+  .btn-group {
+    flex-direction: column;
+  }
+
+  .btn-custom {
+    width: 100%;
+  }
+}
+
+/* Gallery Section */
+.gallery-section {
+    background-color: #172e54;
+}
+
+.gallery-section img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+}
+
+/* Media Queries for smaller devices */
+@media (max-width: 768px) {
+    .hero-section {
+        height: 350px;
+    }
+    .hero-text h1 {
+        font-size: 1.75rem;
+    }
+    .hero-text p {
+        font-size: 1rem;
+    }
+    .hero-text {
+        padding: 1.5rem 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section {
+        height: 300px;
+    }
+    .hero-text h1 {
+        font-size: 1.5rem;
+    }
+    .hero-text p {
+        font-size: 0.9rem;
+    }
+    .btn-custom {
+        width: 100%;
+        margin-bottom: 0.75rem;
+    }
+    .hero-text {
+        padding: 1rem 0.75rem;
+    }
+}
+
+/* Background and base styling */
+body {
+    background-color: #1e3a65; /* Dark blue */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.product-section {
+    background-color: #1e3a65;
+}
+
+.product-section .emoji {
+    font-size: 1.5rem;
+}
+
+/* Product cards */
+.product-card {
+    background-color: #D9D9D9; /* Slightly lighter blue */
+    border: none;
+    border-radius: 0.7rem;
+    box-shadow: 0 4px 8px rgb(0 0 0 / 0.2);
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-card img {
+    border-radius: 0.7rem 0.7rem 0 0;
+    height: 220px;
+    object-fit: cover;
+}
+
+.price {
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+/* Buttons inside cards */
+.product-card .btn-primary {
+    background-color: #0a7bce;
+    border-color: #0a7bce;
+}
+
+.product-card .btn-primary:hover {
+    background-color: #095aa0;
+    border-color: #095aa0;
+}
+
+.product-card .btn-outline-light {
+    color: white;
+    border-color: white;
+}
+
+.product-card .btn-outline-light:hover {
+    background-color: white;
+    color: #0a7bce;
+    border-color: white;
+}
+
+/* Responsive adjustments */
+@media (max-width: 767.98px) {
+    .product-card img {
+        height: 180px;
+    }
+}
+
+/* Additional button at bottom */
+.btn-secondary {
+    background-color: #8c8c8c;
+    border: none;
+}
+
+.btn-secondary:hover {
+    background-color: #6e6e6e;
+}
+
+.about-section {
+    background-color: #1a2e56; /* Navy blue matching your theme */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.about-section h3 {
+    font-size: 1.8rem;
+}
+
+.about-section p {
+    line-height: 1.5;
+}
+
+/* Image styling */
+.about-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 1rem;
+    box-shadow: 0 4px 10px rgb(0 0 0 / 0.3);
+}
+
+/* Button styling */
+.about-section .btn-light {
+    background-color: #d1d1d1;
+    color: #222;
+    border-radius: 0.3rem;
+    padding: 0.4rem 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.about-section .btn-light:hover,
+.about-section .btn-light:focus {
+    background-color: #bfbfbf;
+    color: #000;
+    text-decoration: none;
+}
+
+/* Responsive font size for smaller screens */
+@media (max-width: 576px) {
+    .about-section h3 {
+        font-size: 1.5rem;
+    }
+
+    .about-section p {
+        font-size: 1rem;
+    }
+}
+
+.find-us-section {
+    background-color: #1e3a65; /* dark blue consistent with site */
+}
+
+/* Make iframe responsive */
+.map-responsive {
+    position: relative;
+    overflow: hidden;
+    padding-bottom: 56.25%; /* 16:9 aspect ratio */
+    height: 0;
+}
+
+.map-responsive iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Heading style */
+.find-us-section h2 {
+    font-size: 2rem;
+}
+
+/* Optional small screen adjustment */
+@media (max-width: 576px) {
+    .find-us-section h2 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Contact Section */
+
+.contact-section {
+  background-color: #1e3a65; /* dark blue */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.contact-info p {
+  font-style: italic;
+  font-size: 0.95rem;
+  line-height: 1.3;
+}
+
+.contact-info svg {
+  stroke: white;
+  width: 20px;
+  height: 20px;
+}
+
+.form-wrapper {
+  background-color: #5a75b8;
+  border-radius: 15px;
+}
+
+.form-wrapper label {
+  font-weight: 600;
+}
+
+.form-control-sm {
+  background-color: white;
+  color: black;
+  font-size: 0.9rem;
+  border-radius: 5px;
+  border: none;
+}
+
+.form-control-sm::placeholder {
+  color: #888;
+  font-style: italic;
+}
+
+.form-control-sm:focus {
+  box-shadow: 0 0 5px rgba(10, 123, 206, 0.7);
+  border-color: #0a7bce;
+}
+
+.btn-send {
+  background-color: black;
+  color: white;
+  font-weight: 600;
+  border-radius: 0;
+  padding: 0.5rem;
+  border: none;
+  transition: background-color 0.25s ease;
+}
+
+.btn-send:hover,
+.btn-send:focus {
+  background-color: #444;
+  color: white;
+}
+
+/* Footer */
+
+.footer-section {
+  background-color: #144272;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-left h5 {
+  font-size: 1.1rem;
+  margin-bottom: 0.4rem;
+}
+
+.footer-links ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+.footer-links ul li {
+  margin-bottom: 0.4rem;
+}
+
+.footer-links .footer-link {
+  color: #dcdcdc;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.footer-links .footer-link:hover {
+  color: #ffcc00;
+  text-decoration: underline;
+}
+
+.footer-contact p {
+  font-size: 0.95rem;
+}
+
+.social-icons {
+  margin-top: 0.5rem;
+}
+
+.social-icon {
+  color: #dcdcdc;
+  font-size: 1.2rem;
+  text-decoration: none;
+  display: inline-block;
+  transition: color 0.2s ease;
+}
+
+.social-icon:hover {
+  color: #ffcc00;
+}
+
+hr {
+  margin-top: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+/* Responsive */
+
+@media (max-width: 576px) {
+  .contact-info, 
+  .form-wrapper {
+    text-align: center !important;
+  }
+
+  .footer-contact {
+    text-align: center !important;
+  }
+
+  .footer-links ul {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    padding-left: 0;
+  }
+}
+
+

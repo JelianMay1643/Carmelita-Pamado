@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact - CARMELITA's FRESH CATCH</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="../assets/style/style.css" />
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">CARMELITA's FRESH CATCH</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav fw-bold">
+          <li class="nav-item"><a class="nav-link" href="../index.html">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="../pages/about.html">ABOUT</a></li>
+          <li class="nav-item"><a class="nav-link" href="../pages/product.html">PRODUCTS</a></li>
+          <li class="nav-item"><a class="nav-link active" href="../pages/contact.html">CONTACT</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contact Section -->
+  <section class="contact-section py-5">
+    <div class="container">
+      <div class="row justify-content-center align-items-start g-5">
+        <!-- Contact Info -->
+        <div class="col-md-5 text-white contact-info">
+          <h3 class="fw-bold mb-4">Contact Us</h3>
+          <p class="mb-3">
+            <span class="icon me-2">📍</span>
+            <em>7W2X+6JC Cordova market place, Juan Sitoy Street Corner Martin, Poblacion, Cordova, 6017 Cebu</em>
+          </p>
+          <p class="mb-4 d-flex align-items-center gap-2">
+            <span class="icon">📞</span>
+            <span>+639932611643</span>
+          </p>
+          <div class="social-icons d-flex gap-3">
+            <a href="#" aria-label="Facebook" title="Facebook" class="social-icon">
+              <!-- Facebook SVG icon -->
+               <img src="../assets/images/fb.png" alt="facebook" style="height: 20px; width: 20px;" />
+          </a>
+            </a>
+            <a href="mailto:example@gmail.com" aria-label="Gmail" title="Gmail" class="social-icon">
+              <img src="../assets/images/email.jpg" alt="Gmail"style="height: 20px; width: 20px;" />
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="col-md-5 form-wrapper p-4 rounded">
+          <form>
+            <div class="row mb-3">
+              <div class="col">
+                <label for="firstName" class="form-label">First Name</label>
+                <input type="text" id="firstName" class="form-control form-control-sm" placeholder="Enter First name" />
+              </div>
+              <div class="col">
+                <label for="lastName" class="form-label">Last Name</label>
+                <input type="text" id="lastName" class="form-control form-control-sm" placeholder="Enter Last name" />
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" id="email" class="form-control form-control-sm" placeholder="Enter Email address" />
+            </div>
+
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" rows="5" class="form-control form-control-sm" placeholder="Message here..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-send w-100">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-section py-4 text-white">
+    <div class="container d-flex flex-column flex-md-row justify-content-between">
+      <div class="footer-left mb-3 mb-md-0" style="max-width: 350px;">
+        <h5 class="fw-bold mb-2">CARMELITA's FRESH CATCH</h5>
+        <p class="mb-0">
+          📍 <em>7W2X+6JC Cordova market place, Juan Sitoy Street Corner Martin, Poblacion, Cordova, 6017 Cebu</em>
+        </p>
+      </div>
+
+      <div class="footer-links mb-3 mb-md-0">
+        <h6 class="fw-semibold mb-2">Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="../index.html" class="footer-link">Home</a></li>
+          <li><a href="../pages/about.html" class="footer-link">About</a></li>
+          <li><a href="../pages/product.html" class="footer-link">Product</a></li>
+          <li><a href="../pages/contact.html" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact text-md-end text-center">
+        <h6 class="fw-semibold mb-2">Contact Info</h6>
+        <p class="mb-2">
+          📞 +639932611643
+        </p>
+        <div class="d-flex justify-content-center justify-content-md-end gap-3">
+          <a href="#" aria-label="Facebook" class="footer-social">
+            <!-- Facebook SVG icon -->
+            <img src="../assets/images/fb.png" alt="facebook" style="height: 20px; width: 20px;" />
+          </a>
+          <a href="mailto:example@gmail.com" aria-label="Gmail" class="footer-social">
+            <img src="../assets/images/email.jpg" alt="Gmail"style="height: 20px; width: 20px;" />
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <hr class="footer-divider" />
+
+    <div class="text-center small pt-2">
+      &copy; 2025 Design By Group 4 BSIT 2D
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

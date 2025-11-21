@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CARMELITA's FRESH CATCH</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="./assets/style/style.css" />
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">CARMELITA's FRESH CATCH</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav fw-bold">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="./index.html">HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./pages/about.html">ABOUT</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./pages/product.html">PRODUCTS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./pages/contact.html">CONTACT</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section position-relative">
+  <img src="./assets/images/market.jpg" alt="Fish market" class="hero-img" />
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <h1>Fresh fish, trusted by the community</h1>
+    <p>Freshly caught, fairly priced, and loved by the community we serve</p>
+    <div class="btn-group">
+      <button class="btn btn-custom" onclick="location.href='./pages/contact.html'">Order Now</button>
+      <button class="btn btn-custom" onclick="location.href='./pages/product.html'">Visit Us</button>
+    </div>
+  </div>
+</header>
+
+
+
+
+    <!-- Gallery section -->
+    <section class="gallery-section py-5">
+        <div class="container">
+            <div class="row g-3">
+                <div class="col-12 col-md-4">
+                    <img src="./assets/images/card 1.jpg" alt="Fresh Fish 1" class="img-fluid rounded" />
+                </div>
+                <div class="col-12 col-md-4">
+                    <img src="./assets/images/card 2.jpg" alt="Fresh Fish 2" class="img-fluid rounded" />
+                </div>
+                <div class="col-12 col-md-4">
+                    <img src="./assets/images/card3.jpg" alt="Fresh Fish 3" class="img-fluid rounded" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="product-section text-center text-white py-5">
+        <div class="container">
+            <h2 class="fw-bold mb-3">Fresh Catch <span class="emoji">🐟</span></h2>
+            <p class="mb-1 fs-5">Daily fresh seafood, straight from local fishermen.</p>
+            <p class="mb-4">
+                Selected every morning for quality and flavor. Choose from Bangus, Tilapia, Tuna, and more.
+            </p>
+
+            <div class="row justify-content-center g-4 mb-4">
+                <!-- Card 1 -->
+                <div class="col-12 col-md-4">
+                    <div class="card product-card h-100">
+                        <img src="./assets/images/tamban.jpg" class="card-img-top" alt="Tamban" />
+                        <div class="card-body text-start">
+                            <h5 class="card-title fw-bold">Tamban</h5>
+                            <p class="card-text">Affordable and tasty choice for everyday meals.</p>
+                            <p class="price mb-3">₱100.00/kg</p>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-primary btn-sm flex-fill" onclick="location.href='./pages/contact.html'">Order Now</button>
+                                <button class="btn btn-outline-light btn-sm flex-fill" onclick="location.href='./pages/contact.html'">Inquire Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-12 col-md-4">
+                    <div class="card product-card h-100">
+                        <img src="./assets/images/bangus.jpg" class="card-img-top" alt="Bangus" />
+                        <div class="card-body text-start">
+                            <h5 class="card-title fw-bold">Bangus</h5>
+                            <p class="card-text">Fresh and tender milkfish, perfect for grilling or frying.</p>
+                            <p class="price mb-3">₱180.00/kg</p>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-primary btn-sm flex-fill" onclick="location.href='./pages/contact.html'">Order Now</button>
+                                <button class="btn btn-outline-light btn-sm flex-fill" onclick="location.href='./pages/contact.html'">Inquire Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-12 col-md-4">
+                    <div class="card product-card h-100">
+                        <img src="./assets/images/bariles.jpg" class="card-img-top" alt="Bariles (Tuna)" />
+                        <div class="card-body text-start">
+                            <h5 class="card-title fw-bold">Bariles (Tuna)</h5>
+                            <p class="card-text">Meaty and flavorful, ideal for sinigang.</p>
+                            <p class="price mb-3">₱280.00/kg</p>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-primary btn-sm flex-fill" onclick="location.href='./pages/contact.html'">Order Now</button>
+                                <button class="btn btn-outline-light btn-sm flex-fill" onclick="location.href='./pages/contact.html'">Inquire Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn btn-secondary fw-bold px-4" onclick="location.href='./pages/product.html'">More Products &rarr;</button>
+        </div>
+    </section> 
+
+    <section class="about-section py-5 text-white">
+    <div class="container">
+        <div class="row align-items-center">
+            <!-- Text -->
+            <div class="col-12 col-md-7">
+                <h3 class="fw-bold">About Carmelita Pamado</h3>
+                <p class="mb-4 fs-5">
+                    Carmelita Pamado has been selling fresh fish at Cordova Public Market for over 10 years.
+                    She’s known for providing the community with clean, fresh, and affordable seafood every day.
+                </p>
+                <button class="btn btn-light btn-sm fw-semibold" onclick="location.href='./pages/about.html'">
+                    Know More &rarr;
+                </button>
+            </div>
+
+            <!-- Image -->
+            <div class="col-12 col-md-5 text-center text-md-end mt-4 mt-md-0">
+                <img src="./assets/images/carmelitapamado.jpg" alt="Carmelita Pamado" class="about-img rounded" />
+            </div>
+        </div>
+    </div>
+</section>
+
+ <section class="find-us-section py-5 text-center text-white">
+    <div class="container">
+        <h2 class="fw-bold mb-4">Find Us</h2>
+        <div class="map-responsive">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3933.1376478834503!2d123.98700677655125!3d10.255924552553162!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33a9983f264cb99d%3A0x88ee1ea4f8f4d8d2!2sCordova%20Public%20Market!5e0!3m2!1sen!2sph!4v1686719695273!5m2!1sen!2sph" 
+                width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+</section>
+ 
+<section class="contact-section py-5 text-white">
+  <div class="container">
+    <div class="row g-4 justify-content-center align-items-start">
+      <!-- Contact Info -->
+      <div class="col-12 col-md-5 contact-info">
+        <h4 class="fw-bold mb-3">Contact Us</h4>
+        <p><span class="me-1">📍</span>7W2X+6JC Cordova market place, Juan Sitoy Street Corner Martin, Poblacion, Cordova, 6017 Cebu</p>
+        <p class="d-flex align-items-center mb-0">
+          <span class="me-2"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
+            <path d="M3.654 1.328a.678.678 0 0 1 .747-.133c.292.13.53.341.728.6l.54.657c.16.195.215.473.136.72l-.547 1.65a.678.678 0 0 1-.65.444c-.14 0-.276-.038-.4-.103l-1.263-.727a11.01 11.01 0 0 0 4.638 4.637l.726-1.263c.066-.124.104-.26.104-.4a.678.678 0 0 1 .445-.65l1.65-.547a.678.678 0 0 1 .72.136l.657.54c.26.197.47.436.6.728a.678.678 0 0 1-.134.747l-2.15 2.15a1.745 1.745 0 0 1-1.948.38c-1.043-.414-2.37-1.267-3.927-2.823-1.555-1.555-2.408-2.883-2.823-3.927a1.745 1.745 0 0 1 .38-1.947l2.151-2.15z"/>
+          </svg></span>
+          +639932611643
+        </p>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="col-12 col-md-5 form-wrapper p-4 rounded">
+        <form>
+          <div class="row mb-3">
+            <div class="col">
+              <label for="firstName" class="form-label">First Name</label>
+              <input type="text" class="form-control form-control-sm" id="firstName" placeholder="Enter First name" />
+            </div>
+            <div class="col">
+              <label for="lastName" class="form-label">Last Name</label>
+              <input type="text" class="form-control form-control-sm" id="lastName" placeholder="Enter Last name" />
+            </div>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control form-control-sm" id="email" placeholder="Enter Email address" />
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control form-control-sm" id="message" rows="5" placeholder="Message here..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-dark w-100 btn-send">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer-section py-4 text-white">
+  <div class="container">
+    <div class="row g-4">
+      <!-- Left footer -->
+      <div class="col-12 col-md-4 footer-left">
+        <h5 class="fw-bold">CARMELITA's FRESH CATCH</h5>
+        <p class="mb-0 small">📍7W2X+6JC Cordova market place, Juan Sitoy Street Corner Martin, Poblacion, Cordova, 6017 Cebu</p>
+      </div>
+
+      <!-- Middle footer: Quick Links -->
+      <div class="col-12 col-md-4 footer-links text-center">
+        <h6 class="fw-semibold mb-3">Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="./index.html" class="footer-link">Home</a></li>
+          <li><a href="./pages/about.html" class="footer-link">About</a></li>
+          <li><a href="./pages/product.html" class="footer-link">Product</a></li>
+          <li><a href="./pages/contact.html" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Right footer: Contact Info -->
+      <div class="col-12 col-md-4 footer-contact text-md-end text-center">
+        <h6 class="fw-semibold mb-3">Contact Info</h6>
+        <p class="mb-2 d-flex align-items-center justify-content-center justify-content-md-end">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-telephone me-2" viewBox="0 0 16 16">
+            <path d="M3.654 1.328a.678.678 0 0 1 .747-.133c.292.13.53.341.728.6l.54.657c.16.195.215.473.136.72l-.547 1.65a.678.678 0 0 1-.65.444c-.14 0-.276-.038-.4-.103l-1.263-.727a11.01 11.01 0 0 0 4.638 4.637l.726-1.263c.066-.124.104-.26.104-.4a.678.678 0 0 1 .445-.65l1.65-.547a.678.678 0 0 1 .72.136l.657.54c.26.197.47.436.6.728a.678.678 0 0 1-.134.747l-2.15 2.15a1.745 1.745 0 0 1-1.948.38c-1.043-.414-2.37-1.267-3.927-2.823-1.555-1.555-2.408-2.883-2.823-3.927a1.745 1.745 0 0 1 .38-1.947l2.151-2.15z"/>
+          </svg>
+          +639932611643
+        </p>
+
+        <div class="social-icons">
+          <a href="#" class="social-icon me-3" title="Facebook" aria-label="Facebook">
+            <i class="bi bi-facebook"></i>
+            <img src="./assets/images/fb.png" alt="facebook" style="height: 20px; width: 20px;" />
+          </a>
+          <a href="#" class="social-icon" title="Gmail" aria-label="Gmail">
+            <img src="./assets/images/email.jpg" alt="Gmail" style="height: 20px; width: 20px;" />
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <hr style="border-color: #444;" />
+    <div class="text-center small mt-3">
+      &copy; 2025 Design By Group 4 BSIT 2D
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
+
+
+    <!-- Bootstrap JS and Popper.js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
